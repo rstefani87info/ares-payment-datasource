@@ -1,0 +1,15 @@
+{
+  "name": "@ares/payment-datasource",
+  "version": "1.0.0",
+  "description": "ARES generic Payment Datasource",
+  "main": "src/index.js",
+  "type": "module",
+  "dependencies": {
+    "@ares/core": "workspace:*",
+    "@ares/data-rest-connection": "workspace:*"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  }
+}

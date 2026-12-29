@@ -1,0 +1,5 @@
+{
+  "index": {
+    "paymentDatasourceConstructor": "Crea una nuova istanza generica del Datasource di Pagamento."
+  }
+}

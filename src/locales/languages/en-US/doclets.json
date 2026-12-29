@@ -1,0 +1,5 @@
+{
+  "index": {
+    "paymentDatasourceConstructor": "Creates a new generic Payment Datasource instance."
+  }
+}
