@@ -14,6 +14,7 @@ class MyCustomPaymentDatasource extends PaymentDatasource {
   }
 }
 
+// eslint-disable-next-line require-await
 async function run() {
   console.log("--- 01: Defining a Custom Payment Datasource ---");
 
